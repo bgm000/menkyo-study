@@ -1,0 +1,9 @@
+.DS_Store
+*.rtf
+*.jsonl
+extracted_*.json
+combined_data.json
+answers.json
+test_data.js
+.claude/
+app/images/crops/t*_q*.jpg
